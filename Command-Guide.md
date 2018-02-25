@@ -44,7 +44,7 @@
 <br>**Search Queries:** skript, addons, aliases, spigot, paperspigot, paper etc.
 <br>**Examples:** `!sk downloads` - `!sk down skript` - `!sk down skript and aliases` - `!sk down skript aliases paper`
 
-* **!sk syntax** - **!sk syntaxExamples** - **!sk randomSyntax** - **!sk match** - **!sk matchSyntax** `Syntax`
+* **!sk syntax** - **!sk syntaxExamples** - **!sk randomSyntax** - **!sk match** - **!sk matchSyntax** `[code syntax]`
 <br>*- Generate random usage examples from a Skript code syntax.*
 
 * **!sk invite** - **!sk link** - **!sk inviteLink** - **!sk join**
